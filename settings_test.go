@@ -10,8 +10,8 @@ import (
 	"strings"
 	"testing"
 
-	layoutmgr "github.com/asosick/iridium_layout_manager"
-	"github.com/asosick/iridium_layout_manager/internal/e2eapp"
+	layoutmgr "github.com/goiridium/iridium-layout-manager"
+	"github.com/goiridium/iridium-layout-manager/internal/e2eapp"
 )
 
 var (

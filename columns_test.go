@@ -3,7 +3,7 @@ package layoutmgr
 import (
 	"testing"
 
-	"github.com/asosick/iridium_layout_manager/views"
+	"github.com/goiridium/iridium-layout-manager/views"
 )
 
 func TestCascadeFillsBreakpointsAsIridiumDoes(t *testing.T) {

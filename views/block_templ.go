@@ -11,7 +11,7 @@ import templruntime "github.com/a-h/templ/runtime"
 import (
 	"strconv"
 
-	"github.com/iridiumgo/iridium-icons/icon/icons"
+	"github.com/goiridium/iridium-icons/icon/icons"
 )
 
 // Block renders one placed block as a layout_manager_block Alpine component

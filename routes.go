@@ -17,7 +17,7 @@ import (
 	"github.com/goiridium/iridium/network/wrapper"
 	"github.com/google/uuid"
 
-	"github.com/asosick/iridium_layout_manager/views"
+	"github.com/goiridium/iridium-layout-manager/views"
 )
 
 // route suffixes — kept short because they live under the page slug.

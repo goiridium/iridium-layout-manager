@@ -12,7 +12,7 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/iridiumgo/iridium-icons/icon/icons"
+	"github.com/goiridium/iridium-icons/icon/icons"
 )
 
 // PageData carries everything the page template needs at render time.

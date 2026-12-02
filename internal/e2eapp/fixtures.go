@@ -12,6 +12,7 @@ import (
 	"time"
 
 	"github.com/a-h/templ"
+	icons "github.com/goiridium/iridium-icons/icon/icons"
 	"github.com/goiridium/iridium/core/collections"
 	"github.com/goiridium/iridium/core/context/ctxForm"
 	"github.com/goiridium/iridium/core/context/ctxTable"
@@ -27,9 +28,8 @@ import (
 	"github.com/goiridium/iridium/core/widget/chart"
 	"github.com/goiridium/iridium/core/widget/stats"
 	"github.com/goiridium/iridium/core/widget/tablewidget"
-	icons "github.com/iridiumgo/iridium-icons/icon/icons"
 
-	layoutmgr "github.com/asosick/iridium_layout_manager"
+	layoutmgr "github.com/goiridium/iridium-layout-manager"
 )
 
 // SlowDelay is how long the "slow" fixture block takes to render.

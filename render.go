@@ -9,7 +9,7 @@ import (
 	"github.com/a-h/templ"
 	"github.com/goiridium/iridium/core/context/ctxkeys"
 
-	"github.com/asosick/iridium_layout_manager/views"
+	"github.com/goiridium/iridium-layout-manager/views"
 )
 
 // buildInitialPageData builds the page for a full page render: the layout

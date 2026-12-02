@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/asosick/iridium_layout_manager/internal/e2eapp"
+	"github.com/goiridium/iridium-layout-manager/internal/e2eapp"
 )
 
 var (

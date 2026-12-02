@@ -13,6 +13,7 @@ import (
 
 	"github.com/a-h/templ"
 
+	icons "github.com/goiridium/iridium-icons/icon/icons"
 	"github.com/goiridium/iridium/config"
 	"github.com/goiridium/iridium/core/context/ctxWidget"
 	"github.com/goiridium/iridium/core/driver/slicedriver"
@@ -24,9 +25,8 @@ import (
 	"github.com/goiridium/iridium/core/widget/stats"
 	tablewidget "github.com/goiridium/iridium/core/widget/tablewidget"
 	"github.com/goiridium/iridium/network/middleware"
-	icons "github.com/iridiumgo/iridium-icons/icon/icons"
 
-	layoutmgr "github.com/asosick/iridium_layout_manager"
+	layoutmgr "github.com/goiridium/iridium-layout-manager"
 )
 
 type order struct {

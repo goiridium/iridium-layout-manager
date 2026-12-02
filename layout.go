@@ -5,6 +5,7 @@ import (
 	"net/http"
 
 	"github.com/a-h/templ"
+	"github.com/goiridium/iridium-icons/icon"
 	"github.com/goiridium/iridium/core/action/actions"
 	"github.com/goiridium/iridium/core/action/traits"
 	"github.com/goiridium/iridium/core/context/ctxPanel"
@@ -13,9 +14,8 @@ import (
 	"github.com/goiridium/iridium/core/page/pages"
 	"github.com/goiridium/iridium/core/widget"
 	"github.com/goiridium/iridium/network/wrapper"
-	"github.com/iridiumgo/iridium-icons/icon"
 
-	"github.com/asosick/iridium_layout_manager/views"
+	"github.com/goiridium/iridium-layout-manager/views"
 )
 
 // LayoutManagerPage is an Iridium panel page that lets the end-user arrange

@@ -22,7 +22,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/asosick/iridium_layout_manager/internal/e2eapp"
+	"github.com/goiridium/iridium-layout-manager/internal/e2eapp"
 )
 
 const defaultPort = "18788"

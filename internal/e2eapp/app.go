@@ -37,7 +37,7 @@ import (
 	"github.com/goiridium/iridium/core/panel"
 	"github.com/goiridium/iridium/network/middleware"
 
-	layoutmgr "github.com/asosick/iridium_layout_manager"
+	layoutmgr "github.com/goiridium/iridium-layout-manager"
 )
 
 // PanelPath is where the test panel is mounted.

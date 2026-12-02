@@ -20,7 +20,7 @@ The beauty of Go is its duck typing lets you mix and match your custom code into
 ## Install
 
 ```bash
-go get github.com/asosick/iridium_layout_manager@latest
+go get github.com/goiridium/iridium-layout-manager@latest
 ```
 
 ## Quick start
@@ -35,7 +35,7 @@ import (
     "github.com/goiridium/iridium/core/panel"
     "github.com/goiridium/iridium/core/widget/stats"
 
-    layoutmgr "github.com/asosick/iridium_layout_manager"
+    layoutmgr "github.com/goiridium/iridium-layout-manager"
     "myapp/dashboard/components" // your own templ components
 )
 
