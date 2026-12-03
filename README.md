@@ -353,7 +353,6 @@ npx playwright test
 
 Known defects are kept as expected failures (`test.fail()`) with their number
 in the title. A fix makes its marker fail, so remove the marker with the fix.
-`TESTING_REPORT.md` lists them.
 
 ## License
 MIT
