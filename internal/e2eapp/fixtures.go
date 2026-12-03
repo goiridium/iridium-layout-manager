@@ -14,9 +14,9 @@ import (
 	"github.com/a-h/templ"
 	icons "github.com/goiridium/iridium-icons/icon/icons"
 	"github.com/goiridium/iridium/core/collections"
-	"github.com/goiridium/iridium/core/context/ctxForm"
-	"github.com/goiridium/iridium/core/context/ctxTable"
-	"github.com/goiridium/iridium/core/context/ctxWidget"
+	"github.com/goiridium/iridium/core/context/ctxform"
+	"github.com/goiridium/iridium/core/context/ctxtable"
+	"github.com/goiridium/iridium/core/context/ctxwidget"
 	"github.com/goiridium/iridium/core/context/ctxkeys"
 	"github.com/goiridium/iridium/core/driver/slicedriver"
 	"github.com/goiridium/iridium/core/field/fields"
@@ -204,12 +204,12 @@ func (a *App) widgetBlocks() []layoutmgr.BlockSpec {
 				Label("Add note").
 				ModalForm(form.New[Order](driver).
 					Schema(fields.NewInput[Order]("Notes")).
-					Action(func(*ctxForm.FormSubmit[Order]) error { return nil })),
+					Action(func(*ctxform.FormSubmit[Order]) error { return nil })),
 		).
 		RowActions(
 			tableactions.NewRowAction[Order]("inspect").
 				Label("Inspect").
-				Callback(func(ctx *ctxTable.TableRowAction[Order]) error {
+				Callback(func(ctx *ctxtable.TableRowAction[Order]) error {
 					ctx.GetWriter().Header().Set("X-E2E-Inspected", ctx.Model.ID)
 					return nil
 				}),
@@ -221,7 +221,7 @@ func (a *App) widgetBlocks() []layoutmgr.BlockSpec {
 			stats.NewStat("orders").Title("Orders").Description("148").Icon(icons.ShoppingBag),
 		)
 
-	revenueChart := chart.New[*ctxWidget.Widget]("revenue-chart").
+	revenueChart := chart.New[*ctxwidget.Widget]("revenue-chart").
 		Label("Revenue").
 		ChartType("bar").
 		ChartData(map[string]any{

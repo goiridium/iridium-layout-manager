@@ -10,7 +10,7 @@ import (
 	"github.com/goiridium/iridium/bootstrap/auth"
 	"github.com/goiridium/iridium/config"
 	"github.com/goiridium/iridium/core/auth/user"
-	"github.com/goiridium/iridium/core/context/ctxBase"
+	"github.com/goiridium/iridium/core/context/ctxbase"
 	"github.com/goiridium/iridium/core/context/ctxkeys"
 	"github.com/gorilla/sessions"
 )
@@ -95,7 +95,7 @@ func requestUser(w http.ResponseWriter, r *http.Request) user.IUser {
 	if auth.Store == nil || config.Config == nil {
 		return nil
 	}
-	ctx := ctxBase.NewContext(r, w)
+	ctx := ctxbase.NewContext(r, w)
 	if u, ok := ctx.User(); ok {
 		return u
 	}

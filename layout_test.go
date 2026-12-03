@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/a-h/templ"
-	"github.com/goiridium/iridium/core/context/ctxPanel"
+	"github.com/goiridium/iridium/core/context/ctxpanel"
 	"github.com/goiridium/iridium/core/enum"
 )
 
@@ -42,7 +42,7 @@ func TestCustomPageCloneOwnsItsResolvableState(t *testing.T) {
 // The vertical padding builders keep the chain going and reach the copy of
 // the page each request renders.
 func TestVerticalPaddingBuildersReachEachRequest(t *testing.T) {
-	none := func(*ctxPanel.PanelPage) enum.PageVerticalPadding { return enum.PageVerticalPaddingNone }
+	none := func(*ctxpanel.PanelPage) enum.PageVerticalPadding { return enum.PageVerticalPaddingNone }
 	for name, tc := range map[string]struct {
 		build func(*LayoutManagerPage) *LayoutManagerPage
 		want  enum.PageVerticalPadding

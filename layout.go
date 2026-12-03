@@ -8,7 +8,7 @@ import (
 	"github.com/goiridium/iridium-icons/icon"
 	"github.com/goiridium/iridium/core/action/actions"
 	"github.com/goiridium/iridium/core/action/traits"
-	"github.com/goiridium/iridium/core/context/ctxPanel"
+	"github.com/goiridium/iridium/core/context/ctxpanel"
 	"github.com/goiridium/iridium/core/enum"
 	"github.com/goiridium/iridium/core/logger"
 	"github.com/goiridium/iridium/core/page/pages"
@@ -421,7 +421,7 @@ func (p *LayoutManagerPage) Title(value string) *LayoutManagerPage {
 }
 
 // TitleFn is a callback alias for Title.
-func (p *LayoutManagerPage) TitleFn(fn func(ctx *ctxPanel.PanelPage) string) *LayoutManagerPage {
+func (p *LayoutManagerPage) TitleFn(fn func(ctx *ctxpanel.PanelPage) string) *LayoutManagerPage {
 	p.CustomPanelPage.TitleFn(fn)
 	return p
 }
@@ -433,7 +433,7 @@ func (p *LayoutManagerPage) Description(value string) *LayoutManagerPage {
 }
 
 // DescriptionFn is a callback alias for Description.
-func (p *LayoutManagerPage) DescriptionFn(fn func(ctx *ctxPanel.PanelPage) string) *LayoutManagerPage {
+func (p *LayoutManagerPage) DescriptionFn(fn func(ctx *ctxpanel.PanelPage) string) *LayoutManagerPage {
 	p.CustomPanelPage.DescriptionFn(fn)
 	return p
 }
@@ -464,7 +464,7 @@ func (p *LayoutManagerPage) ContentSize(value enum.PageSize) *LayoutManagerPage 
 }
 
 // ContentSizeFn is a callback alias for ContentSize.
-func (p *LayoutManagerPage) ContentSizeFn(fn func(ctx *ctxPanel.PanelPage) enum.PageSize) *LayoutManagerPage {
+func (p *LayoutManagerPage) ContentSizeFn(fn func(ctx *ctxpanel.PanelPage) enum.PageSize) *LayoutManagerPage {
 	p.CustomPanelPage.ContentSizeFn(fn)
 	return p
 }
@@ -478,7 +478,7 @@ func (p *LayoutManagerPage) VerticalPadding(value enum.PageVerticalPadding) *Lay
 }
 
 // VerticalPaddingFn is a callback alias for VerticalPadding.
-func (p *LayoutManagerPage) VerticalPaddingFn(fn func(ctx *ctxPanel.PanelPage) enum.PageVerticalPadding) *LayoutManagerPage {
+func (p *LayoutManagerPage) VerticalPaddingFn(fn func(ctx *ctxpanel.PanelPage) enum.PageVerticalPadding) *LayoutManagerPage {
 	p.CustomPanelPage.VerticalPaddingFn(fn)
 	return p
 }
@@ -540,7 +540,7 @@ func (p *LayoutManagerPage) FooterColumnsFixed(columns int) *LayoutManagerPage {
 }
 
 // CanAccess installs an auth gate that runs before the page renders.
-func (p *LayoutManagerPage) CanAccess(fn func(ctx *ctxPanel.PanelPage) bool) *LayoutManagerPage {
+func (p *LayoutManagerPage) CanAccess(fn func(ctx *ctxpanel.PanelPage) bool) *LayoutManagerPage {
 	p.CustomPanelPage.CanAccess(fn)
 	return p
 }

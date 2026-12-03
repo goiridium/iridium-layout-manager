@@ -15,7 +15,7 @@ import (
 
 	icons "github.com/goiridium/iridium-icons/icon/icons"
 	"github.com/goiridium/iridium/config"
-	"github.com/goiridium/iridium/core/context/ctxWidget"
+	"github.com/goiridium/iridium/core/context/ctxwidget"
 	"github.com/goiridium/iridium/core/driver/slicedriver"
 	"github.com/goiridium/iridium/core/iridium"
 	"github.com/goiridium/iridium/core/panel"
@@ -123,7 +123,7 @@ func dashboardPage() *layoutmgr.LayoutManagerPage {
 			stats.NewStat("customers").Title("Customers").Description("2,840").Icon(icons.Users),
 		)
 
-	revenueChart := chart.New[*ctxWidget.Widget]("revenue-chart").
+	revenueChart := chart.New[*ctxwidget.Widget]("revenue-chart").
 		Label("Revenue overview").
 		ChartType("area").
 		ChartData(map[string]any{
@@ -133,7 +133,7 @@ func dashboardPage() *layoutmgr.LayoutManagerPage {
 
 	ordersWidget := tablewidget.New[order]("recent-orders", orderTable)
 
-	channelChart := chart.New[*ctxWidget.Widget]("channel-chart").
+	channelChart := chart.New[*ctxwidget.Widget]("channel-chart").
 		Label("Orders by channel").
 		ChartType("bar").
 		ChartData(map[string]any{
@@ -142,7 +142,7 @@ func dashboardPage() *layoutmgr.LayoutManagerPage {
 			"height":     220,
 		})
 
-	trafficChart := chart.New[*ctxWidget.Widget]("traffic-chart").
+	trafficChart := chart.New[*ctxwidget.Widget]("traffic-chart").
 		Label("Traffic sources").
 		ChartType("donut").
 		ChartData(map[string]any{
@@ -151,7 +151,7 @@ func dashboardPage() *layoutmgr.LayoutManagerPage {
 			"height":     240,
 		})
 
-	conversionChart := chart.New[*ctxWidget.Widget]("conversion-chart").
+	conversionChart := chart.New[*ctxwidget.Widget]("conversion-chart").
 		Label("Conversion rate").
 		ChartType("line").
 		ChartData(map[string]any{

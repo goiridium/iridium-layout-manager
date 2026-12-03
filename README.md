@@ -130,8 +130,8 @@ layoutmgr.DynamicBlock("cam:"+cam.ID, cam.Name, func(w http.ResponseWriter, r *h
     return cameraStream(cam)
 })
 
-chart.New[*ctxWidget.Widget]("traffic").
-    ChartDataFn(func(ctx *ctxWidget.Widget) map[string]any {
+chart.New[*ctxwidget.Widget]("traffic").
+    ChartDataFn(func(ctx *ctxwidget.Widget) map[string]any {
         if layoutmgr.IsPreview(ctx.GetRequest()) {
             return sampleTraffic // no query for the gallery
         }

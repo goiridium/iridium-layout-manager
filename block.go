@@ -46,7 +46,7 @@ type previewKey struct{}
 // its request; an Iridium widget with its context's, in any of its ...Fn
 // callbacks:
 //
-//	ChartDataFn(func(ctx *ctxWidget.Widget) map[string]any {
+//	ChartDataFn(func(ctx *ctxwidget.Widget) map[string]any {
 //	    if layoutmgr.IsPreview(ctx.GetRequest()) {
 //	        return sampleData
 //	    }
