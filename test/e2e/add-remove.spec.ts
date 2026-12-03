@@ -13,7 +13,7 @@ test.describe('add and remove', () => {
     const table = await lm.addBlock('table');
     await expect(lm.block(table).locator('tbody tr')).toHaveCount(3);
     const chart = await lm.addBlock('chart');
-    await expect(lm.block(chart).locator('.apexcharts-canvas')).toBeVisible();
+    await expect(lm.block(chart).locator('canvas')).toBeVisible();
     const stats = await lm.addBlock('stats');
     await expect(lm.block(stats).getByText('Revenue', { exact: true })).toBeVisible();
     await lm.closeGallery();

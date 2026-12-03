@@ -1076,7 +1076,7 @@
 
         // previewSettled waits, up to PREVIEW_SETTLE_MAX, for a block that
         // just landed to finish drawing: its charts started (Iridium marks a
-        // chart waiting to start data-apex-chart-pending) and its height
+        // chart waiting to start data-chart-pending) and its height
         // still for two checks in a row.
         previewSettled(stage) {
             return new Promise((resolve) => {
@@ -1085,7 +1085,7 @@
                 let still = 0;
                 const check = () => {
                     const height = stage.offsetHeight;
-                    const pending = stage.querySelector('[data-apex-chart-pending]');
+                    const pending = stage.querySelector('[data-chart-pending]');
                     still = !pending && height === last ? still + 1 : 0;
                     last = height;
                     if (still >= 2 || performance.now() - started > PREVIEW_SETTLE_MAX) resolve();

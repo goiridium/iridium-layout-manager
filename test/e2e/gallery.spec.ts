@@ -26,7 +26,7 @@ test.describe('block gallery', () => {
     expect(stage.drawn).toBeLessThan(stage.laidOut * 0.7);
     // Real widgets preview as on the page.
     await expect(lm.card('table').locator('tbody tr')).toHaveCount(3);
-    await expect(lm.card('chart').locator('.apexcharts-canvas')).toBeVisible();
+    await expect(lm.card('chart').locator('canvas')).toBeVisible();
     // Nothing in a preview takes focus or clicks.
     await expect(card.locator('[data-lm-card-preview]')).toHaveAttribute('inert', '');
 

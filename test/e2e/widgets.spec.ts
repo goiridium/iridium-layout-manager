@@ -38,8 +38,8 @@ test.describe('widgets', () => {
     await lm.plant(layoutOf(['chart', 'chart', 'stats', 'stats']));
     await lm.goto();
     for (const id of ['chart-1', 'chart-2']) {
-      await expect(lm.block(id).locator('.apexcharts-canvas')).toHaveCount(1);
-      await expect(lm.block(id).locator('.apexcharts-bar-area').first()).toBeVisible();
+      await expect(lm.block(id).locator('canvas')).toHaveCount(1);
+      await expect(lm.block(id).locator('canvas')).toBeVisible();
     }
     for (const id of ['stats-3', 'stats-4']) {
       await expect(lm.block(id).getByText('Revenue', { exact: true })).toBeVisible();
