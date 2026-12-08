@@ -23,7 +23,7 @@ The beauty of Go is its duck typing lets you mix and match your custom code into
 go get github.com/goiridium/iridium-layout-manager@latest
 ```
 
-This version needs Go 1.27 and Iridium v0.2.0-alpha.9 or newer. Iridium is in alpha, so
+This version needs Go 1.27 and Iridium v0.3.0-alpha.1 or newer. Iridium is in alpha, so
 the plugin's API may change with it.
 
 ## Quick start
